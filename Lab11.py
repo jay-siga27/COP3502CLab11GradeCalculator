@@ -111,15 +111,15 @@ def assignment_histogram():
     plt.show()
 
 def main():
-    print("1. Student Grade")
-    print("2. Assignment Statistics")
-    print("3. Assignment Histogram")
-    choice = int(input("Enter your choice: "))
+    print("1. Student grade")
+    print("2. Assignment statistics")
+    print("3. Assignment graph")
+    choice = int(input("Enter your selection: "))
 
     if choice == 1:
         grade = student_grade()
         if grade is not None:
-            print("Student Grade: " + str(round(grade)) + "%")
+            print(str(round(grade)) + "%")
     elif choice == 2:
         assignment_statistics()
     elif choice == 3:
