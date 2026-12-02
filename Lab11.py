@@ -86,7 +86,7 @@ def assignment_statistics():
             percentages.append(submission[2])
 
     minimum = min(percentages)
-    average = round(sum(percentages) / len(percentages))
+    average = int(sum(percentages) / len(percentages))
     maximum = max(percentages)
 
     print("Min: " + str(minimum) + "%")
