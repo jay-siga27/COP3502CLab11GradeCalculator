@@ -90,8 +90,8 @@ def assignment_statistics():
     maximum = max(percentages)
 
     print("Min: " + str(minimum) + "%")
+    print("Avg: " + str(average) + "%")
     print("Max: " + str(maximum) + "%")
-    print("Average: " + str(average) + "%")
 
 
 def assignment_histogram():
