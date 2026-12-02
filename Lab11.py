@@ -89,8 +89,8 @@ def assignment_statistics():
     average = round(sum(percentages) / len(percentages))
     maximum = max(percentages)
 
-    print("Minimum: " + str(minimum) + "%")
-    print("Maximum: " + str(maximum) + "%")
+    print("Min: " + str(minimum) + "%")
+    print("Max: " + str(maximum) + "%")
     print("Average: " + str(average) + "%")
 
 
