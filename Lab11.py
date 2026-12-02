@@ -10,3 +10,17 @@ def read_students():
 
     file.close()
     return students
+
+def read_assignments():
+    file = open("data/assignments.txt", "r")
+    assignments = {}
+
+    for i in range(19):
+        name = file.readline().strip()
+        assignment_id = file.readline().strip()
+        points = int(file.readline().strip())
+
+        assignments[name] = [assignment_id, points]
+
+    file.close()
+    return assignments
